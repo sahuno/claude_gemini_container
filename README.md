@@ -2,11 +2,11 @@
 
 Containerized AI coding assistants (Claude Code, Gemini CLI, OpenAI Codex) with bioinformatics workflow tools (Snakemake, Nextflow, nf-core). Multi-arch: amd64 + arm64.
 
-## Current Versions (Updated: November 2026)
+## Current Versions (Updated: December 2026)
 
 | Tool | Version | Description |
 |------|---------|-------------|
-| **Claude Code** | 2.1.332 | Anthropic's AI coding CLI |
+| **Claude Code** | 2.1.333 | Anthropic's AI coding CLI |
 | **Gemini CLI** | 0.71.1 | Google's Gemini AI CLI |
 | **OpenAI Codex** | 0.172.0 | OpenAI's Codex CLI |
 | **Snakemake** | 9.27.2 | Workflow management system |
