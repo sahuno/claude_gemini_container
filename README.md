@@ -8,7 +8,7 @@ Containerized AI coding assistants (Claude Code, Gemini CLI, OpenAI Codex) with 
 |------|---------|-------------|
 | **Claude Code** | 2.1.346 | Anthropic's AI coding CLI |
 | **Gemini CLI** | 0.73.0 | Google's Gemini AI CLI |
-| **OpenAI Codex** | 0.177.3 | OpenAI's Codex CLI |
+| **OpenAI Codex** | 0.177.4 | OpenAI's Codex CLI |
 | **Snakemake** | 9.27.2 | Workflow management system |
 | **nf-core** | 4.2.2 | Community curated Nextflow pipelines |
 
